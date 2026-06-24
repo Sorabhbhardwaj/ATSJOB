@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Your Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="profile-page">
+
+    <main class="profile-shell">
+        <section class="profile-card">
+            <div class="profile-intro">
+                <p class="eyebrow">Candidate Profile</p>
+                <h1>Complete Your Candidate Profile</h1>
+                <p>Please provide your professional details to unlock all features.</p>
+            </div>
+
+            <div id="error-message" class="error-message"></div>
+
+            <form id="profileForm">
+                <div class="field-group">
+                    <label for="title">Professional Title</label>
+                    <input type="text" id="title" placeholder="e.g. Full Stack Developer" required>
+                </div>
+
+                <div class="field-group">
+                    <label for="skills">Skills (comma separated)</label>
+                    <input type="text" id="skills" placeholder="e.g. JavaScript, React, Node.js" required>
+                </div>
+
+                <div class="field-group">
+                    <label for="bio">Short Bio</label>
+                    <textarea id="bio" placeholder="Tell companies a little about yourself..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Save Profile</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script1.js"></script>
+</body>
+</html>
